@@ -1,0 +1,217 @@
+fileFormatVersion: 2
+guid: f6279733d62a7554ca663244d5131c88
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: "DostB\xFCy\xFCc\xFC_2(Clone)"
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature.013
+      parentName: "DostB\xFCy\xFCc\xFC_2(Clone)"
+      position: {x: -11.155051, y: 5.380626, z: 0.00000062115765}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 33.523106, y: 33.523106, z: 33.523106}
+    - name: Belly_Bone
+      parentName: Armature.013
+      position: {x: -0, y: 0, z: -0.011879697}
+      rotation: {x: 0.7071068, y: -0, z: -0, w: 0.7071067}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Ass_Bone
+      parentName: Belly_Bone
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 1, y: -1.7763568e-15, z: 0.000000043711395, w: 0}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Leg_Up_Bone.L
+      parentName: Ass_Bone
+      position: {x: -0.0059597883, y: 0.0008743036, z: 5.13597e-10}
+      rotation: {x: -2.1175824e-22, y: -0.00000016292068, z: -1.7763568e-15, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Leg_Down_Bone.L
+      parentName: Leg_Up_Bone.L
+      position: {x: 2.4646951e-16, y: 0.0049986085, z: 1.4210854e-16}
+      rotation: {x: -0, y: -0, z: -3.4499797e-29, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Leg_Down_Bone.L_end
+      parentName: Leg_Down_Bone.L
+      position: {x: -0, y: 0.0048318063, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Leg_Up_Bone.R
+      parentName: Ass_Bone
+      position: {x: 0.0059597883, y: 0.0008743036, z: 0.0000000015556395}
+      rotation: {x: 2.1175824e-22, y: 0.000000075497894, z: -1.7763568e-15, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Leg_Down_Bone.R
+      parentName: Leg_Up_Bone.R
+      position: {x: -2.4646951e-16, y: 0.0049986085, z: 1.4210854e-16}
+      rotation: {x: -0, y: -0, z: -1.5987301e-29, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Leg_Down_Bone.R_end
+      parentName: Leg_Down_Bone.R
+      position: {x: -0, y: 0.0048318063, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Chest_Bone
+      parentName: Belly_Bone
+      position: {x: -0, y: 0.008653701, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Belly_Bone.002
+      parentName: Chest_Bone
+      position: {x: -0, y: 0.02076444, z: 0}
+      rotation: {x: -0, y: -0, z: -0, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Belly_Bone.002_end
+      parentName: Belly_Bone.002
+      position: {x: -0, y: 0.011089267, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Shoulder_Bone.L
+      parentName: Chest_Bone
+      position: {x: -0, y: 0.011951873, z: 0}
+      rotation: {x: 0.000000029802322, y: 0.000000029802322, z: 0.6781416, w: 0.73493123}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Arm_Up_Bone.L
+      parentName: Shoulder_Bone.L
+      position: {x: -0.00001636371, y: 0.008585969, z: 0.0000071644768}
+      rotation: {x: 0.019823812, y: 0.049769428, z: 0.062250707, w: 0.9966218}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: Arm_Down_Bone.L
+      parentName: Arm_Up_Bone.L
+      position: {x: 2.0489097e-10, y: 0.008121178, z: 0}
+      rotation: {x: 0.0011969748, y: 0.106296375, z: -0.01619912, w: 0.99420184}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999998}
+    - name: Arm_Down_Bone.L_end
+      parentName: Arm_Down_Bone.L
+      position: {x: -0, y: 0.013448266, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Shoulder_Bone.R
+      parentName: Chest_Bone
+      position: {x: -0, y: 0.011951873, z: 0}
+      rotation: {x: 0.000000029802322, y: -0.000000029802322, z: -0.6781416, w: 0.73493123}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: Arm_Up_Bone.R
+      parentName: Shoulder_Bone.R
+      position: {x: 0.00001636371, y: 0.008585969, z: 0.0000071644768}
+      rotation: {x: 0.019823812, y: -0.049769428, z: -0.062250707, w: 0.9966218}
+      scale: {x: 1.0000002, y: 1.0000001, z: 1}
+    - name: Arm_Down_Bone.R
+      parentName: Arm_Up_Bone.R
+      position: {x: -2.0489097e-10, y: 0.008121178, z: 0}
+      rotation: {x: -0.0011969748, y: 0.106296375, z: -0.01619912, w: -0.99420184}
+      scale: {x: 0.9999998, y: 0.9999999, z: 0.9999998}
+    - name: Arm_Down_Bone.R_end
+      parentName: Arm_Down_Bone.R
+      position: {x: -0, y: 0.013448266, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Cube.002
+      parentName: "DostB\xFCy\xFCc\xFC_2(Clone)"
+      position: {x: -11.155052, y: 4.623125, z: 0.00000062115765}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
