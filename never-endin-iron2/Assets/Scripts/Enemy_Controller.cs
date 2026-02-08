@@ -116,8 +116,15 @@ public class Enemy_Controller : MonoBehaviour
         {
 
             GM.enemyCount-= 1;
+          
+            if (GM.Chars[0] == gameObject)
+            {
+                GM.NextChar();
+
+            }
             GM.Chars.Remove(gameObject);
             GM.playerInventory.AddMoney(5 * CS.Level);
+           
             if (CS.Level==1)
             {
                 GM.addxp(10);
@@ -136,10 +143,7 @@ public class Enemy_Controller : MonoBehaviour
 
 
             Destroy(gameObject);
-            if (GM.Chars[0] ==gameObject)
-            {
-                GM.NextChar();
-            }
+           
 
 
         }
@@ -150,7 +154,6 @@ public class Enemy_Controller : MonoBehaviour
         gameObject.transform.GetChild(0).gameObject.SetActive(false);
         if (GM.Chars[0]==gameObject)
         {
-            Debug.Log(gameObject.name);
             gameObject.transform.GetChild(0).gameObject.SetActive(true);
             if (isBurning)
             {
@@ -186,6 +189,7 @@ public class Enemy_Controller : MonoBehaviour
    
     public void TakeDamage(float dam, int elemantType,bool isCritik)
     {
+        Debug.Log("1");
         //1 = ateş 2=buz 3=hava 4=toprak 
         // daha faza hasar = %10 
         // daha az hasar = -%10
@@ -237,6 +241,8 @@ public class Enemy_Controller : MonoBehaviour
             }
             dam -= (CS.Resistance / 100) * dam;
             CS.Health -= dam;
+            
+            
             GetComponent<Character_Stats>().PlayDamageSound(true);
         }
         else

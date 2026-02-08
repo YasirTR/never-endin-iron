@@ -68,7 +68,7 @@ public class Char_Controlller : MonoBehaviour
                         {
                             skillButtons.SetActive(true);
                             skillButtons.transform.parent.GetComponent<YasirAbalityScript>().OnEnable();
-
+                            Debug.Log("1111");
                         }
                         else
                         {
@@ -169,24 +169,17 @@ public class Char_Controlller : MonoBehaviour
 
     public void EfectByTurn()
     {
-        if (isactive)
-        {
-            transform.GetChild(3).gameObject.SetActive(true);
-        }
-        else
-        {
-            transform.GetChild(3).gameObject.SetActive(false);
-        }
+        transform.GetChild(3).gameObject.SetActive(false);
         if (GM.Chars[0] == gameObject)
         {
-            Debug.Log(gameObject.name);
+            transform.GetChild(3).gameObject.SetActive(true);
             
             Turn++;
             if (upgradeTurn > 0)
             {
                 upgradeTurn--;
             }
-            else if (upgradeTurn < 0)
+            else if (upgradeTurn <= 0)
             {
                 CS.Critical /= 1.35f;
                 CS.Agility /= 1.35f;

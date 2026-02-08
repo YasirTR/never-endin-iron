@@ -83,7 +83,7 @@ public class CharacterSelection : MonoBehaviour
         PlayerPrefs.SetInt("first", 0);
         Debug.Log("charselected:" + selectedChar.gameObject.name);
         PlayerPrefs.SetString("firstchar", selectedChar.gameObject.name);
-        SceneManager.LoadScene(6);
+        SceneManager.LoadScene(1);
         //gManager.Chars.Add(selectedChar);
         //SceneManager.LoadScene("Yasirsahne");
     }

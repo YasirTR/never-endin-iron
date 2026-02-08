@@ -168,6 +168,7 @@ public class YasirAbalityScript : MonoBehaviour
         {
             gm = GameManagerS.instance;
         }
+        
         cs = gm.Chars[0].GetComponent<Char_Controlller>().CS;
         anim = gm.Chars[0].GetComponent<Animator>();
         type = cs.Type;

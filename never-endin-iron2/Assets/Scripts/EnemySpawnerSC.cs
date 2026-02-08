@@ -21,7 +21,7 @@ public class EnemySpawnerSC : MonoBehaviour
     private void Awake()
     {
         gm = GameManagerS.instance;
-
+        SpawnEnemies();
     }
 
 

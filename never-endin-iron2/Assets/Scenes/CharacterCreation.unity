@@ -3664,9 +3664,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   Chars: []
   usChars: []
-  SelectedChar: {fileID: 0}
   sl: {fileID: 0}
-  SChar: 0
   charposs: []
   enemyPoss: []
   SelectedMat: {fileID: 0}
@@ -3698,7 +3696,8 @@ MonoBehaviour:
   isBoss: 0
   bossnumber: 0
   lvlSectionNumber: 
-  commonAssassinDamageSound: {fileID: 0}
+  order: {fileID: 0}
+  commonAssassinDamageSound: {fileID: 8300000, guid: 51e3b9f0683798a459a8feeb12116cbb, type: 3}
   audioSource: {fileID: 0}
 --- !u!4 &1827727635
 Transform:

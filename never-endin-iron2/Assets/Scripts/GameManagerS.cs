@@ -137,7 +137,6 @@ public class GameManagerS : MonoBehaviour
             floatValues.Add((Chars[i].GetComponent<Character_Stats>().CS.Agility) * Random.Range(0.7f, 2f));
         }
 
-        // �ki listeyi e�le�tir
         var pairedList = floatValues
             .Select((value, index) => new { Value = value, Obj = Chars[index] })
             .OrderByDescending(pair => pair.Value) // B�y�kten k����e s�ralama
@@ -145,7 +144,8 @@ public class GameManagerS : MonoBehaviour
 
         // S�ralanm�� GameObject listesini olu�tur
         Chars = pairedList.Select(pair => pair.Obj).ToList();
-        //order.SetUI();
+       
+        order.SetUI();
     }
     
     public void addxp(int xp)
@@ -212,6 +212,7 @@ public class GameManagerS : MonoBehaviour
        
         if (Chars[0].CompareTag("Enemy"))
         {
+            Debug.Log(Chars[0].name);
             Chars[0].GetComponent<Enemy_Controller>().attack();
         }
         else
@@ -220,6 +221,7 @@ public class GameManagerS : MonoBehaviour
         }
         skillButtons.SetActive(false);
 
+        
         for (int i = 0; i < Chars.Count; i++)
         {
             if (Chars[i].CompareTag("Enemy"))

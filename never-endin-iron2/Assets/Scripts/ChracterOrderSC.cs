@@ -24,17 +24,21 @@ public class ChracterOrderSC : MonoBehaviour
 
     public void SetUI()
     {
+        List<GameObject> bb= new List<GameObject>();
+        bb = new List<GameObject>(gManager.Chars);
+       
         for (int i = 0; i < karakterimageListesi.Count; i++)
         {
             karakterimageListesi[i].gameObject.SetActive(false);
         }
         if (gManager.Chars.Count > 0)
         {
-          
-            for (int i = 0; i < gManager.Chars.Count; i++)
+            Debug.Log(bb.Count);
+            for (int i = 0; i < bb.Count; i++)
             {
+               
                 karakterimageListesi[i].gameObject.SetActive(true);
-                karakterimageListesi[i].sprite = sprites[gManager.Chars[i]
+                karakterimageListesi[i].sprite = sprites[bb[i]
                 .GetComponent<Character_Stats>().CS.Type];
             }
 

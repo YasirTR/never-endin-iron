@@ -24,6 +24,7 @@ public class NextVagon : MonoBehaviour
     {
         gm.bosslevel--;
         gm.sl.saveButton();
+        gm.Set_Queue();
         gm.NextChar();        
         if (!gm.isBoss)
         {            
