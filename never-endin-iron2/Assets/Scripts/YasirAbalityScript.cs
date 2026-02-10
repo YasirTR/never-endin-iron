@@ -59,6 +59,7 @@ public class YasirAbalityScript : MonoBehaviour
     }
     public void GiveInfo(int index)
     {
+        infoText.transform.parent.gameObject.SetActive(true);
         if (index!=0)
         {
             infoText.gameObject.transform.parent.position = skillIcons[index-1].
@@ -196,7 +197,7 @@ public class YasirAbalityScript : MonoBehaviour
     }
     public void ExitInfo()
     {
-
+        infoText.transform.parent.gameObject.SetActive(false);
     }
     public IEnumerator StandartAttack()
     {
