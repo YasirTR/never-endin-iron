@@ -1,0 +1,84 @@
+{
+    "items": [
+        {
+            "key": "wait1",
+            "value": "Bekleme: Kaynak yeniler ve turu geçirir."
+        },
+        {
+            "key": "wait2",
+            "value": "ok"
+        },
+        {
+            "key": "wait3",
+            "value": "Sadece turu geçer"
+        },
+        {
+            "key": "Attack",
+            "value": "Standart saldırı:herhangi bir kaynağa ihtiyaç duymaz,critik vurabilir ıskalayabilir. Hasar"
+        },
+        {
+            "key": "Powered Attack",
+            "value": "Güçlü saldırı: herhangi bir kaynağa ihtiyaç duymaz,critik vurabilir ıskalayabilir: Hasar:"
+        },
+        {
+            "key": "Shield",
+            "value": "Kalkan: Kendi önüne veya bir takım arkadaşının önüne kalkan açarak alınacak hasarı engeller. Kalkan miktarı"
+        },
+        {
+            "key": "Shield2",
+            "value": "Düşmana kalkan ile vurur ve sersemletme şansı elde eder.(%30).Hasar:"
+        },
+        {
+            "key": "Wild",
+            "value": "Vahşi:Saldırı gücünü ve kritik vuruş ihtimalini 2 tur boyunca artırır."
+        },
+        {
+            "key": "FireBall",
+            "value": "Ateş Topu: Atılan düşmana 2 tur yanma etkisi uygular. Hasar:"
+        },
+        {
+            "key": "lightening",
+            "value": "Yıldırım: Saldırılan düşmana büyü hasarının 2 katı harar veriri ,yanındaki 2 düşmana daha hasar verir. Seken yıldırımların hasarı yarıya düşer. 1.Hasar"
+        },
+        {
+            "key": "FireArea",
+            "value": "Ateş Alanı: Düşmanların altına bir ateş alanı açar ve bu alan içindeki tüm düşmanlara büyü hasarının yarısı kadar hasar verir. Hasar: "
+        },
+        {
+            "key": "Heal",
+            "value": "Şifa: Takım arkadaşının veya kendi canını büyü hasarı kadar yeniler."
+        },
+        {
+            "key": "MultiArrows",
+            "value": "Çoklu Ok: Biriktirdiği bütün okları bir düşmana boşaltır. Okların hasarı yarıya düşer.  Toplam hasar:"
+        },
+        {
+            "key": "DoubleAttack",
+            "value": "Çifte Saldırı: İki düşmana birden saldırır. Saldırılacak ikinci düşman rastgele seçilir. Fazladan 1 ok harcar. Hasar"
+        },
+        {
+            "key": "PoisonArrow",
+            "value": "Zehirli Ok: Normal saldırının yarısı kadar hasar verir. Sonraki 3 tur zehir etkisi uygular. Hasar:"
+        },
+        {
+            "key": "ArrowRain",
+            "value": "Ok Yağmuru: Elindeki bütün okları kullanarak havaya sıkar ve tüm düşmanlara  hasar verir. Hasar:"
+        },
+        {
+            "key": "SneakAttack",
+            "value": "Gizli Saldırı: O turdaki saldırı hakkını harcar. Sonraki 5 saldırı sırasına 2  tane düz saldırı ekler. Bu saldırıların rasgele rakibelere burur ve kritik vurma ihtimali artar.(%50).Hasar:"
+        },
+        {
+            "key": "Hide",
+            "value": "Saklanma: Kaçınma ihtimalini ve kritik vurma ihtimalini 6 tur artırır.(+%35)"
+        },
+        {
+            "key": "DoubleAttack",
+            "value": "Çifte Saldırı: Bir düşmana saldırır, ardından diğer düşmana verdiği hasarın yarısı kadar hasar verir. Hasar:"
+        },
+        {
+            "key": "DeadAttack",
+            "value": "Ani ölüm:Düşmanın canı %25 in altındaysa hasar vermek yerine öldürür.Bossların için bu sınır %5 olur.Öldüremezse kritik vurur. Hasar:"
+        }
+    ]
+}

@@ -5,6 +5,7 @@ using System.Linq;
 using UnityEngine;
 using Random = UnityEngine.Random;
 using UnityEngine.UI;
+using TMPro;
 
 public class YasirAbalityScript : MonoBehaviour
 {
@@ -20,10 +21,12 @@ public class YasirAbalityScript : MonoBehaviour
     public Sprite[] Button3;
     public Sprite[] Button4;
     public Sprite[] Button5;
-    
+    public Transform waitbutton;
+    public TextMeshProUGUI infoText;
+    LocalizationManager LM;
     void Start()
     {
-        
+        LM = LocalizationManager.Instance;
      
         
     }
@@ -56,18 +59,144 @@ public class YasirAbalityScript : MonoBehaviour
     }
     public void GiveInfo(int index)
     {
-        switch(index)
+        if (index!=0)
         {
-            case 0:
-                switch(cs.Type)
-                {
-                    case 1:
-
-                        break;
-                }
-                break;
-            default:break;
+            infoText.gameObject.transform.parent.position = skillIcons[index-1].
+                transform.position + new Vector3(0, 150, 0);
         }
+        else
+        {
+            infoText.gameObject.transform.parent.position = skillIcons[index]
+                .transform.position + new Vector3(-100, 100, 0);
+        }
+            switch (index)
+            {
+                case 0:
+                    infoText.gameObject.transform.parent.position = waitbutton.position + new Vector3(-100, 100, 0);
+                    infoText.text = LM.GetLocalizedValue("wait1");
+                    switch (cs.Type)
+                    {
+                        case 1:
+                            infoText.text += "Stamina+" + ((cs.Resistance * 1.2f) + 5 + cs.Level * 2);
+                            break;
+                        case 2:
+                            infoText.text += "Mana+" + ((cs.Resistance * 1.2f) + 10 + cs.Level * 2);
+                            break;
+                        case 3:
+                            int o2 = 0;
+                            if (cs.Level > 5)
+                            {
+                                int oo = cs.Level % 5;
+                                o2 = cs.Level;
+                                o2 -= oo;
+                                o2 /= 5;
+
+                            }
+                            else
+                            {
+                                o2 = 1;
+                            }
+
+                            infoText.text += LM.GetLocalizedValue("wait2") + o2;
+                            break;
+                        case 4:
+                            infoText.text += LM.GetLocalizedValue("wait3");
+                            break;
+
+                        default: break;
+                    }
+
+                    break;
+                case 1:
+                    infoText.text = LM.GetLocalizedValue("Attack") + cs.Damage;
+                    break;
+                case 2:
+                    switch (cs.Type)
+                    {
+                        case 1:
+                            int damageMultiplier;
+                            if (cs.Stamina < 25f)
+                                damageMultiplier = 2;
+                            else
+                            {
+                                damageMultiplier = (int)(cs.Stamina / 25f) + 1;
+                            }
+
+                            infoText.text = LM.GetLocalizedValue("Powered Attack") + ((cs.Damage + cs.SDamage + cs.weaponDamage) * damageMultiplier);
+                            break;
+                        case 2:
+                            infoText.text = LM.GetLocalizedValue("FireBall") + (0.5f * (cs.SDamage + cs.weaponDamage));
+                            break;
+                        case 3:
+                            infoText.text = LM.GetLocalizedValue("MultiArrows") + ((cs.Arrows * cs.SDamage + cs.weaponDamage) / 2);
+                            break;
+                        case 4:
+                            infoText.text = LM.GetLocalizedValue("SneakAttack") + cs.Damage + " x2";
+                            break;
+                    }
+                    break;
+                case 3:
+
+                    switch (cs.Type)
+                    {
+                        case 1:
+                            infoText.text = LM.GetLocalizedValue("Shield") + cs.SDamage;
+                            break;
+                        case 2:
+                            infoText.text = LM.GetLocalizedValue("lightening") + (cs.SDamage * 2);
+                            break;
+                        case 3:
+                            infoText.text = LM.GetLocalizedValue("DoubleAttack") + (cs.weaponDamage);
+                            break;
+                        case 4:
+                            infoText.text = LM.GetLocalizedValue("Hide");
+                            break;
+                    }
+                    break;
+                case 4:
+
+                    switch (cs.Type)
+                    {
+                        case 1:
+                            infoText.text = LM.GetLocalizedValue("Shield2") + (cs.Damage + cs.weaponDamage);
+                            break;
+                        case 2:
+                            infoText.text = LM.GetLocalizedValue("FireArea") + (cs.SDamage / 2);
+                            break;
+                        case 3:
+
+                            infoText.text = LM.GetLocalizedValue("PoisonArrow") + (cs.weaponDamage);
+                            break;
+                        case 4:
+                            infoText.text = LM.GetLocalizedValue("Hide");
+                            break;
+                    }
+                    break;
+                case 5:
+
+                    switch (cs.Type)
+                    {
+                        case 1:
+                            infoText.text = LM.GetLocalizedValue("Wild");
+                            break;
+                        case 2:
+                            infoText.text = LM.GetLocalizedValue("Heal") + cs.SDamage;
+                            break;
+                        case 3:
+                            infoText.text = LM.GetLocalizedValue("ArrowRain") + (((cs.Damage + cs.weaponDamage
+                                + cs.SDamage) * cs.Arrows) / gm.enemyCount);
+                            break;
+                        case 4:
+                            infoText.text = LM.GetLocalizedValue("DeadAttack") + cs.Damage * 2;
+                            break;
+                    }
+                    break;
+                default: break;
+            }
+    }
+    public void ExitInfo()
+    {
+
     }
     public IEnumerator StandartAttack()
     {
@@ -117,7 +246,7 @@ public class YasirAbalityScript : MonoBehaviour
         gm.Chars[0].GetComponent<Char_Controlller>().selectE.GetComponent<Animator>().SetTrigger("DamageTaken");
         switch (type)
         {
-            case 1://Sava��� g��l� sald�r�
+            case 1://savascı
                 if (cs.Stamina > 0f)
                 {
                     int damageMultiplier;
@@ -152,7 +281,6 @@ public class YasirAbalityScript : MonoBehaviour
             case 3://Ok�u �oklu ok
                 if (cs.Arrows > 0)
                 {
-                    Debug.Log("123123123");
                     float damage = (cs.Arrows * cs.SDamage + cs.weaponDamage) / 2;
                     bool cri = Random.Range(0, 10) < cs.Critical ? true : false;
                     gm.Chars[0].GetComponent<Char_Controlller>().selectE.GetComponent<Enemy_Controller>().TakeDamage

@@ -1,0 +1,82 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 328171b1c081e784ea08c747dff4c0b3, type: 3}
+  m_Name: tr
+  m_EditorClassIdentifier: 
+  languageCode: tr
+  entries:
+  - key: wait1
+    value: "Bekleme: Kaynak yeniler ve turu ge\xE7irir."
+  - key: wait2
+    value: ok
+  - key: wait3
+    value: "Sadece turu ge\xE7er"
+  - key: Attack
+    value: "Standart sald\u0131r\u0131:herhangi bir kayna\u011Fa ihtiya\xE7 duymaz,critik
+      vurabilir \u0131skalayabilir. Hasar"
+  - key: Powered Attack
+    value: "G\xFC\xE7l\xFC sald\u0131r\u0131: herhangi bir kayna\u011Fa ihtiya\xE7
+      duymaz,critik vurabilir \u0131skalayabilir: Hasar:"
+  - key: Shield
+    value: "Kalkan: Kendi \xF6n\xFCne veya bir tak\u0131m arkada\u015F\u0131n\u0131n
+      \xF6n\xFCne kalkan a\xE7arak al\u0131nacak hasar\u0131 engeller. Kalkan miktar\u0131"
+  - key: Shield2
+    value: "D\xFC\u015Fmana kalkan ile vurur ve sersemletme \u015Fans\u0131 elde
+      eder.(%30).Hasar:"
+  - key: Wild
+    value: "Vah\u015Fi:Sald\u0131r\u0131 g\xFCc\xFCn\xFC ve kritik vuru\u015F ihtimalini
+      2 tur boyunca art\u0131r\u0131r."
+  - key: FireBall
+    value: "Ate\u015F Topu: At\u0131lan d\xFC\u015Fmana 2 tur yanma etkisi uygular.
+      Hasar:"
+  - key: lightening
+    value: "Y\u0131ld\u0131r\u0131m: Sald\u0131r\u0131lan d\xFC\u015Fmana b\xFCy\xFC
+      hasar\u0131n\u0131n 2 kat\u0131 harar veriri ,yan\u0131ndaki 2 d\xFC\u015Fmana
+      daha hasar verir. Seken y\u0131ld\u0131r\u0131mlar\u0131n hasar\u0131 yar\u0131ya
+      d\xFC\u015Fer. 1.Hasar"
+  - key: FireArea
+    value: "Ate\u015F Alan\u0131: D\xFC\u015Fmanlar\u0131n alt\u0131na bir ate\u015F
+      alan\u0131 a\xE7ar ve bu alan i\xE7indeki t\xFCm d\xFC\u015Fmanlara b\xFCy\xFC
+      hasar\u0131n\u0131n yar\u0131s\u0131 kadar hasar verir. Hasar: "
+  - key: Heal
+    value: "\u015Eifa: Tak\u0131m arkada\u015F\u0131n\u0131n veya kendi can\u0131n\u0131
+      b\xFCy\xFC hasar\u0131 kadar yeniler."
+  - key: MultiArrows
+    value: "\xC7oklu Ok: Biriktirdi\u011Fi b\xFCt\xFCn oklar\u0131 bir d\xFC\u015Fmana
+      bo\u015Falt\u0131r. Oklar\u0131n hasar\u0131 yar\u0131ya d\xFC\u015Fer.  Toplam
+      hasar:"
+  - key: DoubleAttack
+    value: "\xC7ifte Sald\u0131r\u0131: \u0130ki d\xFC\u015Fmana birden sald\u0131r\u0131r.
+      Sald\u0131r\u0131lacak ikinci d\xFC\u015Fman rastgele se\xE7ilir. Fazladan
+      1 ok harcar. Hasar"
+  - key: PoisonArrow
+    value: "Zehirli Ok: Normal sald\u0131r\u0131n\u0131n yar\u0131s\u0131 kadar hasar
+      verir. Sonraki 3 tur zehir etkisi uygular. Hasar:"
+  - key: ArrowRain
+    value: "Ok Ya\u011Fmuru: Elindeki b\xFCt\xFCn oklar\u0131 kullanarak havaya s\u0131kar
+      ve t\xFCm d\xFC\u015Fmanlara  hasar verir. Hasar:"
+  - key: SneakAttack
+    value: "Gizli Sald\u0131r\u0131: O turdaki sald\u0131r\u0131 hakk\u0131n\u0131
+      harcar. Sonraki 5 sald\u0131r\u0131 s\u0131ras\u0131na 2  tane d\xFCz sald\u0131r\u0131
+      ekler. Bu sald\u0131r\u0131lar\u0131n rasgele rakibelere burur ve kritik vurma
+      ihtimali artar.(%50).Hasar:"
+  - key: Hide
+    value: "Saklanma: Ka\xE7\u0131nma ihtimalini ve kritik vurma ihtimalini 6 tur
+      art\u0131r\u0131r.(+%35)"
+  - key: DoubleAttack
+    value: "\xC7ifte Sald\u0131r\u0131: Bir d\xFC\u015Fmana sald\u0131r\u0131r, ard\u0131ndan
+      di\u011Fer d\xFC\u015Fmana verdi\u011Fi hasar\u0131n yar\u0131s\u0131 kadar
+      hasar verir. Hasar:"
+  - key: DeadAttack
+    value: "Ani \xF6l\xFCm:D\xFC\u015Fman\u0131n can\u0131 %25 in alt\u0131ndaysa
+      hasar vermek yerine \xF6ld\xFCr\xFCr.Bosslar\u0131n i\xE7in bu s\u0131n\u0131r
+      %5 olur.\xD6ld\xFCremezse kritik vurur. Hasar:"
