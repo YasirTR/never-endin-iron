@@ -188,7 +188,7 @@ public class GameManagerS : MonoBehaviour
                 }
                 else if (!ismarket)
                 {
-                    nv.next(a);
+                    nv.next(true);
                 }
             }
         }

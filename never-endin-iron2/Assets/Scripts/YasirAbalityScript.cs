@@ -54,7 +54,21 @@ public class YasirAbalityScript : MonoBehaviour
         StartCoroutine(Abality4());
         panel.SetActive(false);
     }
-    
+    public void GiveInfo(int index)
+    {
+        switch(index)
+        {
+            case 0:
+                switch(cs.Type)
+                {
+                    case 1:
+
+                        break;
+                }
+                break;
+            default:break;
+        }
+    }
     public IEnumerator StandartAttack()
     {
         anim.SetTrigger("Attack");
